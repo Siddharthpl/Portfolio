@@ -1,0 +1,205 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --neo-yellow: #fbff48;
+  --neo-pink: #ff70a6;
+  --neo-blue: #3b82f6;
+  --neo-green: #33ff57;
+  --neo-purple: #a855f7;
+  --neo-orange: #ff9f1c;
+  --neo-red: #ff2a2a;
+  --neo-white: #fffdf5;
+  --neo-black: #121212;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.shadow-hard {
+  box-shadow: 4px 4px 0 0 #000;
+}
+
+.shadow-hard-sm {
+  box-shadow: 2px 2px 0 0 #000;
+}
+
+.shadow-hard-lg {
+  box-shadow: 8px 8px 0 0 #000;
+}
+
+.shadow-hard-xl {
+  box-shadow: 12px 12px 0 0 #000;
+}
+
+.text-neo-black {
+  color: var(--neo-black);
+}
+.text-neo-white {
+  color: var(--neo-white);
+}
+.text-neo-yellow {
+  color: var(--neo-yellow);
+}
+.text-neo-pink {
+  color: var(--neo-pink);
+}
+.text-neo-blue {
+  color: var(--neo-blue);
+}
+.text-neo-green {
+  color: var(--neo-green);
+}
+.text-neo-purple {
+  color: var(--neo-purple);
+}
+.text-neo-orange {
+  color: var(--neo-orange);
+}
+.text-neo-red {
+  color: var(--neo-red);
+}
+.text-neo-blue\/60 {
+  color: rgb(59 130 246 / 0.6);
+}
+.text-neo-green\/50 {
+  color: rgb(51 255 87 / 0.5);
+}
+.text-neo-green\/60 {
+  color: rgb(51 255 87 / 0.6);
+}
+.text-neo-orange\/60 {
+  color: rgb(255 159 28 / 0.6);
+}
+.text-neo-pink\/60 {
+  color: rgb(255 112 166 / 0.6);
+}
+.text-neo-purple\/60 {
+  color: rgb(168 85 247 / 0.6);
+}
+
+.bg-neo-black {
+  background-color: var(--neo-black);
+}
+.bg-neo-white {
+  background-color: var(--neo-white);
+}
+.bg-neo-yellow {
+  background-color: var(--neo-yellow);
+}
+.bg-neo-pink {
+  background-color: var(--neo-pink);
+}
+.bg-neo-blue {
+  background-color: var(--neo-blue);
+}
+.bg-neo-green {
+  background-color: var(--neo-green);
+}
+.bg-neo-purple {
+  background-color: var(--neo-purple);
+}
+.bg-neo-orange {
+  background-color: var(--neo-orange);
+}
+.bg-neo-red {
+  background-color: var(--neo-red);
+}
+.bg-neo-black\/60 {
+  background-color: rgb(18 18 18 / 0.6);
+}
+
+.border-neo-green {
+  border-color: var(--neo-green);
+}
+.border-neo-orange {
+  border-color: var(--neo-orange);
+}
+.border-neo-purple {
+  border-color: var(--neo-purple);
+}
+.border-neo-green\/30 {
+  border-color: rgb(51 255 87 / 0.3);
+}
+.border-neo-orange\/30 {
+  border-color: rgb(255 159 28 / 0.3);
+}
+
+.hover\:bg-neo-black:hover {
+  background-color: var(--neo-black);
+}
+.hover\:bg-neo-white:hover {
+  background-color: var(--neo-white);
+}
+.hover\:bg-neo-yellow:hover {
+  background-color: var(--neo-yellow);
+}
+.hover\:bg-neo-pink:hover {
+  background-color: var(--neo-pink);
+}
+.hover\:bg-neo-blue:hover {
+  background-color: var(--neo-blue);
+}
+.hover\:bg-neo-green:hover {
+  background-color: var(--neo-green);
+}
+.hover\:bg-neo-purple:hover {
+  background-color: var(--neo-purple);
+}
+.hover\:bg-neo-orange:hover {
+  background-color: var(--neo-orange);
+}
+
+.hover\:text-neo-yellow:hover {
+  color: var(--neo-yellow);
+}
+.hover\:text-neo-pink:hover {
+  color: var(--neo-pink);
+}
+.hover\:text-neo-blue:hover {
+  color: var(--neo-blue);
+}
+.hover\:text-neo-purple:hover {
+  color: var(--neo-purple);
+}
+.hover\:text-neo-orange:hover {
+  color: var(--neo-orange);
+}
+.hover\:text-neo-red:hover {
+  color: var(--neo-red);
+}
+
+.hover\:border-neo-green:hover {
+  border-color: var(--neo-green);
+}
+.hover\:border-neo-orange:hover {
+  border-color: var(--neo-orange);
+}
+.hover\:border-neo-orange\/50:hover {
+  border-color: rgb(255 159 28 / 0.5);
+}
+.hover\:border-neo-green\/50:hover {
+  border-color: rgb(51 255 87 / 0.5);
+}
+.hover\:border-neo-blue\/50:hover {
+  border-color: rgb(59 130 246 / 0.5);
+}
+.hover\:border-neo-pink\/50:hover {
+  border-color: rgb(255 112 166 / 0.5);
+}
+.hover\:border-neo-purple\/50:hover {
+  border-color: rgb(168 85 247 / 0.5);
+}
+
+*::selection {
+  background-color: var(--neo-black);
+  color: var(--neo-yellow);
+}
